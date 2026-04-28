@@ -1,0 +1,28 @@
+# Iris Aim Site Readability Check
+
+## Checks
+
+- OK: HTML exists
+- OK: CSS exists
+- OK: Course image exists
+- OK: Price image exists
+- OK: OG image exists
+- OK: Mobile course list exists
+- OK: Mobile price list exists
+- OK: Landscape media query exists
+- OK: Discord link exists
+
+## Forced line breaks found
+
+- h1>감으로 쏘던 에임,<br>기준부터 잡습니다.
+- /strong>을 중심으로 진행됩니다.<br>
+            피킹, 무빙, 포지셔닝처럼 교전이 무너지
+- 는 플레이 요소까지 함께 점검하고,<br>
+            에임 기본기와 마우스 컨트롤은 타 FPS
+- div class="phone-title">AIM<br>COURSE
+- p>강의는 에임의 기준을 잡는 과정부터 시작합니다.<br>이후 마우스 컨트롤, 시선 동기화, 자세, 장비 세팅까지 순서대
+- p>에임이 흔들리는 이유는 손 문제만이 아닐 때가 많습니다.<br>VALORANT 교전을 기준으로 피킹, 무빙, 포지셔닝, 시야
+- 처리까지 함께 확인하고,<br>에임 기본기와 마우스 컨트롤은 타 FPS에도 적용할 수 있게 정
+- 시간 코칭, 장기 코칭까지 가격을 한 번에 확인할 수 있습니다.<br>처음 신청하는 분은 1시간 기본 코칭을 가장 추천합니다.
+- <br>손캠 분석이 필요한 경우 30% 추가금이 발생합니다.
+- h2>에임이 계속 흔들린다면,<br>기준부터 다시 잡아야 합니다.
